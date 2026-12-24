@@ -3,7 +3,7 @@
 A Mini Favorite Catalog Application built with Flutter.
 
 ## Developer
-- **Name:** [Nama Lengkap]
+- **Name:** Jamilurrahman
 - **NIM:** 103022500028
 - **Theme:** Mini Favorite Catalog
 
