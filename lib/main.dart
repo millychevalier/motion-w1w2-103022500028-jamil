@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'models/favourite_item.dart';
 
 void main() {
   runApp(const MainApp());
@@ -441,23 +442,6 @@ class HomePage extends StatelessWidget {
     );
   }
 }
-
-class FavoriteItem {
-  final String name;
-  final String category;
-  final double rating;
-  final String image;
-  final String? description;
-
-  FavoriteItem({
-    required this.name,
-    required this.category,
-    required this.rating,
-    required this.image,
-    this.description,
-  });
-}
-
 
 final List<FavoriteItem> favoriteItems = [
   FavoriteItem(
